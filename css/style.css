@@ -156,3 +156,9 @@ body {
 .navbar {
   background-color: var(--cor-fundo-suave) !important;
 }
+
+.foto-evento {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center;
+}
